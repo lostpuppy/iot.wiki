@@ -53,4 +53,4 @@ II. 순서
 
   - DHT22 온습도센서 : https://www.letscontrolit.com/wiki/index.php?title=DHT11_DHT22
     - lestcontrol it에 있는 센서는 저항을 달아야 하는 등 불편하므로 이미 달려있는 형태 구입이 좋음
-      예: https://www.aliexpress.com/item/DHT22-Digital-Temperature-and-Humidity-Sensor-AM2302-Module-PCB-with-Cable-for-Arduino-Free-Shipping-Dropshipping/32730387287.html?ws_ab_test=searchweb0_0,searchweb201602_4_10065_10068_319_317_10696_453_10084_10924_454_10083_10618_10920_10921_10307_10922_10712_5734317_537_536_10713_10059_10884_10887_100031_321_322_10103,searchweb201603_51,ppcSwitch_0&algo_expid=61d2c5a4-9dde-4e9a-89fd-31295c5be3b4-2&algo_pvid=61d2c5a4-9dde-4e9a-89fd-31295c5be3b4
+      예: [DHT22](https://www.aliexpress.com/item/DHT22-Digital-Temperature-and-Humidity-Sensor-AM2302-Module-PCB-with-Cable-for-Arduino-Free-Shipping-Dropshipping/32730387287.html)
