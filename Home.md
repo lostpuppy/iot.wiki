@@ -36,10 +36,17 @@ II. 순서
        4. oled scl - d1 mini gpio-5(D1)
 
   - PMS7003 : https://www.letscontrolit.com/wiki/index.php?title=PMSx003
-   - PMS7003은 5V 전원 공급이 필요하지만 통신은 3.3v를 이용함
-    - PMS7003 PIN1 (5V) - D1 MINI USB (5V)
-    - PMS7003 PIN3 (GND) - D1 MINI GND
-    - PMS7003 PIN9 (TX) - D1 MINI D3 (GPIO0)
+    - PMS7003은 5V 전원 공급이 필요하지만 통신은 3.3v를 이용함
+      1. PMS7003 PIN1 (5V) - D1 MINI USB (5V)
+      2. PMS7003 PIN3 (GND) - D1 MINI GND
+      3. PMS7003 PIN9 (TX) - D1 MINI D3 (GPIO0)
      ![](https://t1.daumcdn.net/cfile/tistory/2543E83C57BA687929)
 
   - MH-Z19 CO2 센서 : https://www.letscontrolit.com/wiki/index.php?title=%22CO2_Sensor_MH-Z19%22
+    - MH-Z19 전원은 3.3v 5v 모두 가능하므로 아무곳이나 연결 가능
+      1. mh-z19 6번(vcc) - d1 mini 5v
+      2. mh-z19 7번(gnd) - d1 mini gnd
+      3. mh-z19 2번(tx) - d1 mini d7
+      4. mh-z19 3번(rx) - d1 mini d6 
+      ※ tx, rx는 d1 mini의 다른 d핀에 연결가능하고 값을 espeasy 화면에서 맞게 셋팅해주면 됨 
+      ![](http://www.ledats.pl/img/cms/mh-z19_pinout.jpg)
