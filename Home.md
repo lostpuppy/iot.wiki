@@ -21,10 +21,12 @@ I. 준비물
 II. 순서
  1. D1 mini 센서에 ESP Easy 펌웨어 올리기
    - 참고 사이트 : https://www.letscontrolit.com/wiki/index.php/ESPEasy#Tutorials
+   - ESP Easy에서 지원하는 센서 종류들은 아래 사이트에 정리되어 있고 그대로 따라하면 연결 가능함
+     https://www.letscontrolit.com/wiki/index.php?title=Devices
+
 
  2. 센서 연결
-
-   - OLED
+   - OLED : https://www.letscontrolit.com/wiki/index.php?title=OLEDDisplay
      - OLED 는 I2C 통신을 해야 하므로 ESP Easy 설정을 아래 그림의 I2C Interface와 같이 해주어야 함
      ![](https://www.letscontrolit.com/wiki/images/thumb/d/da/I2C-Pinsettings.jpg/500px-I2C-Pinsettings.jpg)
      - OLED는 3.3v가 필요하므로 d1 mini와 연결은 다음과 같음
@@ -39,3 +41,5 @@ II. 순서
     - PMS7003 PIN3 (GND) - D1 MINI GND
     - PMS7003 PIN9 (TX) - D1 MINI D3 (GPIO0)
      ![](https://t1.daumcdn.net/cfile/tistory/2543E83C57BA687929)
+
+  - MH-Z19 CO2 센서 : https://www.letscontrolit.com/wiki/index.php?title=%22CO2_Sensor_MH-Z19%22
