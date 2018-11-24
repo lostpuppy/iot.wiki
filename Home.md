@@ -26,14 +26,6 @@ II. 순서
 
 
  2. 센서 연결
-   - OLED : https://www.letscontrolit.com/wiki/index.php?title=OLEDDisplay
-     - OLED 는 I2C 통신을 해야 하므로 ESP Easy 설정을 아래 그림의 I2C Interface와 같이 해주어야 함
-     ![](https://www.letscontrolit.com/wiki/images/thumb/d/da/I2C-Pinsettings.jpg/500px-I2C-Pinsettings.jpg)
-     - OLED는 3.3v가 필요하므로 d1 mini와 연결은 다음과 같음
-       1. oled vcc - d1 mini 3.3v
-       2. oled gnd - d1 mini gnd
-       3. oled sda - d1 mini gpio-4(D2)
-       4. oled scl - d1 mini gpio-5(D1)
 
   - PMS7003 : https://www.letscontrolit.com/wiki/index.php?title=PMSx003
     - PMS7003은 5V 전원 공급이 필요하지만 통신은 3.3v를 이용함
@@ -53,3 +45,12 @@ II. 순서
 
   - DHT22 온습도센서 : https://www.letscontrolit.com/wiki/index.php?title=DHT11_DHT22
     - lestcontrolit에 있는 센서는 저항을 달아야 하는등 불편하므로 [DHT22](https://www.aliexpress.com/item/DHT22-Digital-Temperature-and-Humidity-Sensor-AM2302-Module-PCB-with-Cable-for-Arduino-Free-Shipping-Dropshipping/32730387287.html)와 같은 제품 이용이 편함
+
+   - OLED : https://www.letscontrolit.com/wiki/index.php?title=OLEDDisplay
+     - OLED 는 I2C 통신을 해야 하므로 ESP Easy 설정을 아래 그림의 I2C Interface와 같이 해주어야 함
+     ![](https://www.letscontrolit.com/wiki/images/thumb/d/da/I2C-Pinsettings.jpg/500px-I2C-Pinsettings.jpg)
+     - OLED는 3.3v가 필요하므로 d1 mini와 연결은 다음과 같음
+       1. oled vcc - d1 mini 3.3v
+       2. oled gnd - d1 mini gnd
+       3. oled sda - d1 mini gpio-4(D2)
+       4. oled scl - d1 mini gpio-5(D1)
