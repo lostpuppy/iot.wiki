@@ -23,7 +23,7 @@ II. 순서
   - OLED 는 I2C 통신을 해야 하므로 ESP Easy 설정을 아래 그림의 I2C Interface와 같이 해주어야 함
      ![](https://www.letscontrolit.com/wiki/images/thumb/d/da/I2C-Pinsettings.jpg/500px-I2C-Pinsettings.jpg)
   - PMS7003은 5V 전원 공급이 필요하지만 통신은 3.3v를 이용함
-  * PMS7003 PIN1 (5V) - D1 MINI USB (5V)
-  * PMS7003 PIN3 (GND) - D1 MINI GND
-  * PMS7003 PIN9 (TX) - D1 MINI D3 (GPIO0) 
+   * PMS7003 PIN1 (5V) - D1 MINI USB (5V)
+   * PMS7003 PIN3 (GND) - D1 MINI GND
+   * PMS7003 PIN9 (TX) - D1 MINI D3 (GPIO0) 
      ![](https://t1.daumcdn.net/cfile/tistory/2543E83C57BA687929)
