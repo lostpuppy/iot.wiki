@@ -22,6 +22,7 @@ I. 준비물
 II. 순서
  1. D1 mini 센서에 ESP Easy 펌웨어 올리기
    - 참고 사이트 : https://www.letscontrolit.com/wiki/index.php/ESPEasy#Tutorials
+   - 펌웨어 다운로드 : https://github.com/letscontrolit/ESPEasy/releases
    - ESP Easy에서 지원하는 센서 종류들은 아래 사이트에 정리되어 있고 그대로 따라하면 연결 가능함
      https://www.letscontrolit.com/wiki/index.php?title=Devices
 
