@@ -33,7 +33,7 @@ II. 순서
        3. oled sda - d1 mini gpio-4(D2)
        4. oled scl - d1 mini gpio-5(D1)
 
-  - PMS7003
+  - PMS7003 : https://www.letscontrolit.com/wiki/index.php?title=PMSx003
    - PMS7003은 5V 전원 공급이 필요하지만 통신은 3.3v를 이용함
     - PMS7003 PIN1 (5V) - D1 MINI USB (5V)
     - PMS7003 PIN3 (GND) - D1 MINI GND
