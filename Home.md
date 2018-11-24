@@ -23,16 +23,16 @@ II. 순서
  2. 센서 연결
 
   가. OLED
-  - OLED 는 I2C 통신을 해야 하므로 ESP Easy 설정을 아래 그림의 I2C Interface와 같이 해주어야 함
+   - OLED 는 I2C 통신을 해야 하므로 ESP Easy 설정을 아래 그림의 I2C Interface와 같이 해주어야 함
      ![](https://www.letscontrolit.com/wiki/images/thumb/d/da/I2C-Pinsettings.jpg/500px-I2C-Pinsettings.jpg)
-  - OLED는 3.3v가 필요하므로 d1 mini와 연결은 다음과 같음
+   - OLED는 3.3v가 필요하므로 d1 mini와 연결은 다음과 같음
     - oled vcc - d1 mini 3.3v
     - oled gnd - d1 mini gnd
     - oled sda - d1 mini gpio-4(D2)
     - oled scl - d1 mini gpio-5(D1)
 
   나. PMS7003
-  - PMS7003은 5V 전원 공급이 필요하지만 통신은 3.3v를 이용함
+   - PMS7003은 5V 전원 공급이 필요하지만 통신은 3.3v를 이용함
     - PMS7003 PIN1 (5V) - D1 MINI USB (5V)
     - PMS7003 PIN3 (GND) - D1 MINI GND
     - PMS7003 PIN9 (TX) - D1 MINI D3 (GPIO0)
